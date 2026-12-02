@@ -2,8 +2,6 @@ import PageHero from '../components/PageHero'
 import { O } from '../content/original'
 import { privacySections } from '../content/privacy-original'
 
-const addr = O.contact.info.find((i) => i.title === 'Address').details.join(', ')
-
 export default function PrivacyPolicy() {
   return (
     <>
@@ -24,8 +22,7 @@ export default function PrivacyPolicy() {
             <p>{O.privacy.contactLead}</p>
             <p>
               <strong className="text-[#14102a]">Email:</strong> <a href="mailto:info@clickvorix.com">info@clickvorix.com</a><br />
-              <strong className="text-[#14102a]">Phone:</strong> {O.privacy.phone}<br />
-              <strong className="text-[#14102a]">Address:</strong> {addr}
+              <strong className="text-[#14102a]">Phone:</strong> {O.privacy.phone}
             </p>
           </article>
         </div>

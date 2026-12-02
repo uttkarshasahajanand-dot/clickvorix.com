@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin, Clock, Facebook, Twitter, Linkedin } from 'lucide-react'
+import { Phone, Mail, Clock, Facebook, Twitter, Linkedin } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
 import Bento from '../components/Bento'
@@ -10,8 +10,8 @@ import { X } from '../content/extra'
 import { contactFieldsOriginal } from '../content/formsOriginal'
 
 const c = O.contact
-const icons = { Phone, Email: Mail, Address: MapPin, 'Business Hours': Clock }
-const tone = { Phone: 'text-[#4d7c0f]', Email: 'text-[#0e7490]', Address: 'text-[#be185d]', 'Business Hours': 'text-[#7e22ce]' }
+const icons = { Phone, Email: Mail, 'Business Hours': Clock }
+const tone = { Phone: 'text-[#4d7c0f]', Email: 'text-[#0e7490]', 'Business Hours': 'text-[#7e22ce]' }
 
 export default function Contact() {
   return (
@@ -47,15 +47,9 @@ export default function Contact() {
         </div>
       </section>
 
-      <section className="section !pt-4" aria-label="Location and follow us">
+      <section className="section !pt-4" aria-label="Follow us">
         <div className="container-x grid gap-4 lg:grid-cols-12">
-          <Reveal className="lg:col-span-7">
-            <Bento className="h-full !p-0">
-              <h2 className="p-6 pb-3 font-display text-xl font-semibold text-[#14102a]">{c.findUs.title}</h2>
-              <iframe title={c.findUs.mapTitle} src={c.findUs.map} loading="lazy" className="h-72 w-full border-0 sm:h-80" />
-            </Bento>
-          </Reveal>
-          <Reveal className="space-y-4 lg:col-span-5" delay={0.1}>
+          <Reveal className="grid gap-4 md:grid-cols-3 lg:col-span-12" delay={0.1}>
             <Bento>
               <h2 className="font-display text-lg font-semibold text-[#14102a]">{c.followUs}</h2>
               <div className="mt-4 flex gap-3">

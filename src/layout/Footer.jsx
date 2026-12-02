@@ -51,10 +51,6 @@ export default function Footer() {
                 <a className="hover:text-[#14102a]" href={`mailto:${F.email}`}>{F.email}</a>
               </li>
               <li className="flex items-start gap-2.5">
-                <Icon name="pin" className="mt-0.5 h-4 w-4 shrink-0 text-[#0e7490]" />
-                <span>{F.address}</span>
-              </li>
-              <li className="flex items-start gap-2.5">
                 <Icon name="clock" className="mt-0.5 h-4 w-4 shrink-0 text-[#0e7490]" />
                 <span>
                   {F.hours.map((h) => (
