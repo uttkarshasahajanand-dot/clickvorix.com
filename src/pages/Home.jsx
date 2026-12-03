@@ -127,8 +127,8 @@ function Engine() {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {H.engine.map((e, i) => (
             <Reveal key={e.title} delay={i * 0.06}>
-              <Bento className="h-full !p-0">
-                <div className="p-6">
+              <Bento className="flex h-full flex-col !p-0">
+                <div className="flex-1 p-6">
                   <h3 className="font-display text-lg font-semibold text-[#0e7490]">{e.title}</h3>
                   <p className="mt-3 text-mist-300">{e.description}</p>
                 </div>

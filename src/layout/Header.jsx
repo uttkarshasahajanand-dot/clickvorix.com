@@ -88,8 +88,8 @@ export default function Header() {
                       <ul className="glass-strong !rounded-2xl p-2">
                         {services.map((s) => (
                           <li key={s.slug}>
-                            <Link to={`/service/${s.slug}`} className="flex items-start gap-3 rounded-xl p-3 transition hover:bg-[#14102a]/5">
-                              <span className="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-[#14102a]/10 text-[#0e7490]">
+                            <Link to={`/service/${s.slug}`} className="flex items-center gap-3 rounded-xl p-3 transition hover:bg-[#14102a]/5">
+                              <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-[#14102a]/10 text-[#0e7490]">
                                 <Icon name={s.icon} className="h-4 w-4" />
                               </span>
                               <span>
