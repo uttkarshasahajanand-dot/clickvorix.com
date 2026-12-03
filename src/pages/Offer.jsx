@@ -8,7 +8,7 @@ import Icon from '../components/Icon'
 import { BulletList } from '../components/blocks'
 import { X } from '../content/extra'
 
-const IMG = 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=700&fit=crop'
+const IMG = '/images/clickvorix/offer-01.jpg'
 
 export default function Offer() {
   return (

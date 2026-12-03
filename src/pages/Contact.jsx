@@ -2,6 +2,7 @@ import { Phone, Mail, Clock, Facebook, Twitter, Linkedin } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import Reveal from '../components/Reveal'
 import Bento from '../components/Bento'
+import ContactMap from '../components/ContactMap'
 import DemoForm from '../components/DemoForm'
 import Faq from '../components/Faq'
 import SectionHead from '../components/SectionHead'
@@ -38,6 +39,10 @@ export default function Contact() {
                 </Bento>
               )
             })}
+            <Bento>
+              <h2 className="mb-4 font-display text-lg font-semibold text-[#14102a]">Find Us</h2>
+              <ContactMap className="rounded-xl border border-[#14102a]/10" />
+            </Bento>
           </Reveal>
 
           <Reveal className="lg:col-span-7" delay={0.1}>

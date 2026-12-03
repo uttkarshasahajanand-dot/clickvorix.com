@@ -8,7 +8,7 @@ import { AdBanner, Testimonials } from '../components/blocks'
 import { O } from '../content/original'
 
 const A = O.about
-const TEAM_IMG = 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop'
+const TEAM_IMG = '/images/clickvorix/about-01.jpg'
 const valueIcons = ['target', 'chart', 'sparkles', 'eye']
 const areaIcons = ['search', 'gauge', 'compass']
 
